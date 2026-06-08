@@ -1,0 +1,46 @@
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── Generated data (large, reproducible by running the notebooks) ─────────────
+# Covers Examples/data/, flow_matching/*/data/, and any future data folders.
+**/data/
+**/checkpoints/
+
+# ── Generated outputs (GIFs, images, videos) ──────────────────────────────────
+# Preview files are always regenerated; keep this if you don't want to track
+# final exported GIFs here (they live in the Website repo anyway).
+*.gif
+*.mp4
+*.webm
+*.png
+*.jpg
+*.jpeg
+
+# ── macOS ─────────────────────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ── Editor / tool configs (local only, not useful in history) ─────────────────
+.cursor/
+.codex/
+.claude/settings.local.json
+
+# ── Misc scratch files ────────────────────────────────────────────────────────
+misc.txt
+zoom.png
+
+# ── Vendored README assets (committed on purpose) ─────────────────────────────
+# The website GIFs below are the published Card 5 asset; keep them tracked so the
+# README renders on GitHub even though *.gif is ignored above.
+!assets/
+!assets/*.gif
+!assets/*.png

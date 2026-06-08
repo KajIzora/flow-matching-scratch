@@ -1,0 +1,14 @@
+# Core
+torch>=2.2
+numpy>=1.24
+scipy>=1.10
+
+# Plotting / visualization
+matplotlib>=3.7
+plotly>=5.18
+pillow>=10.0
+
+# Notebooks + interactive widgets
+jupyter>=1.0
+ipython>=8.0
+ipywidgets>=8.0
